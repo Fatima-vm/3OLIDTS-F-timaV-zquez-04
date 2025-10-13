@@ -34,15 +34,15 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.tbApellidos = new System.Windows.Forms.TextBox();
-            this.tbTeléfono = new System.Windows.Forms.TextBox();
+            this.tbTelefono = new System.Windows.Forms.TextBox();
             this.tbNombre = new System.Windows.Forms.TextBox();
             this.tbEstatura = new System.Windows.Forms.TextBox();
             this.tbEdad = new System.Windows.Forms.TextBox();
             this.btGuardar = new System.Windows.Forms.Button();
             this.btLimpiar = new System.Windows.Forms.Button();
             this.gbDiseño = new System.Windows.Forms.GroupBox();
-            this.rbMasculino = new System.Windows.Forms.RadioButton();
             this.rbFemenino = new System.Windows.Forms.RadioButton();
+            this.rbMasculino = new System.Windows.Forms.RadioButton();
             this.gbDiseño.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -99,12 +99,12 @@
             this.tbApellidos.Size = new System.Drawing.Size(100, 20);
             this.tbApellidos.TabIndex = 5;
             // 
-            // tbTeléfono
+            // tbTelefono
             // 
-            this.tbTeléfono.Location = new System.Drawing.Point(129, 81);
-            this.tbTeléfono.Name = "tbTeléfono";
-            this.tbTeléfono.Size = new System.Drawing.Size(100, 20);
-            this.tbTeléfono.TabIndex = 6;
+            this.tbTelefono.Location = new System.Drawing.Point(129, 81);
+            this.tbTelefono.Name = "tbTelefono";
+            this.tbTelefono.Size = new System.Drawing.Size(100, 20);
+            this.tbTelefono.TabIndex = 6;
             // 
             // tbNombre
             // 
@@ -162,17 +162,6 @@
             this.gbDiseño.TabStop = false;
             this.gbDiseño.Text = "Género";
             // 
-            // rbMasculino
-            // 
-            this.rbMasculino.AutoSize = true;
-            this.rbMasculino.Location = new System.Drawing.Point(17, 49);
-            this.rbMasculino.Name = "rbMasculino";
-            this.rbMasculino.Size = new System.Drawing.Size(73, 17);
-            this.rbMasculino.TabIndex = 0;
-            this.rbMasculino.TabStop = true;
-            this.rbMasculino.Text = "Masculino";
-            this.rbMasculino.UseVisualStyleBackColor = true;
-            // 
             // rbFemenino
             // 
             this.rbFemenino.AutoSize = true;
@@ -183,6 +172,18 @@
             this.rbFemenino.TabStop = true;
             this.rbFemenino.Text = "Femenino";
             this.rbFemenino.UseVisualStyleBackColor = true;
+            // 
+            // rbMasculino
+            // 
+            this.rbMasculino.AutoSize = true;
+            this.rbMasculino.Location = new System.Drawing.Point(17, 49);
+            this.rbMasculino.Name = "rbMasculino";
+            this.rbMasculino.Size = new System.Drawing.Size(73, 17);
+            this.rbMasculino.TabIndex = 0;
+            this.rbMasculino.TabStop = true;
+            this.rbMasculino.Text = "Masculino";
+            this.rbMasculino.UseVisualStyleBackColor = true;
+            this.rbMasculino.CheckedChanged += new System.EventHandler(this.rbMasculino_CheckedChanged);
             // 
             // Form1
             // 
@@ -196,7 +197,7 @@
             this.Controls.Add(this.tbEdad);
             this.Controls.Add(this.tbEstatura);
             this.Controls.Add(this.tbNombre);
-            this.Controls.Add(this.tbTeléfono);
+            this.Controls.Add(this.tbTelefono);
             this.Controls.Add(this.tbApellidos);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
@@ -219,7 +220,7 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.TextBox tbApellidos;
-        private System.Windows.Forms.TextBox tbTeléfono;
+        private System.Windows.Forms.TextBox tbTelefono;
         private System.Windows.Forms.TextBox tbNombre;
         private System.Windows.Forms.TextBox tbEstatura;
         private System.Windows.Forms.TextBox tbEdad;
